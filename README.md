@@ -8,7 +8,7 @@ Built with Expo + React Native, this app lets you search hosts, inspect full dev
 
 - API key authentication (manual entry or QR code scanning)
 - Host search with examples, pagination, and screenshot-only mode
-- Full device detail pages (banners, metadata, ports, screenshots)
+- Full device detail pages (banners, 2 metadata, ports, screenshots)
 - Community query explorer (top-voted and latest modes)
 - Interactive map view of current search results
 - Saved hosts and saved searches (persisted locally)
